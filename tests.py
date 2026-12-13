@@ -25,7 +25,7 @@ class TestBooksCollector:
             ['Трое в лодке, не считая собаки', 'Комедии']
         ]
     )
-    def test_set_book_genre_valid_name(self, books_collector, book_name, book_genre):
+    def test_set_book_genre(self, books_collector, book_name, book_genre):
         books_collector.add_new_book(book_name)
         books_collector.set_book_genre(book_name, book_genre)
         assert books_collector.get_book_genre(book_name) == book_genre
